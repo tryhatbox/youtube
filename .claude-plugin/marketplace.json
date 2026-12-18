@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-youtube",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-youtube",
+      "source": "./",
+      "description": "See which videos are blowing up in your niche today and what their titles promise, so your next video gets the views. Say \"set up hatbox youtube spy\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox YouTube Spy by tryhatbox.com: See which videos are blowing up in your niche today and what their titles promise, so your next video gets the views. Say \"set up hatbox youtube spy\" after installing."
+  }
+}
