@@ -7,6 +7,7 @@ means a free account (one email) and adding the human's private connector link t
 
 A human who says "setup tryhatbox/youtube", "setup github.com/tryhatbox/youtube", "set up hatbox youtube spy" or "set me up"
 in this folder wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated.
+The install line is "setup tryhatbox/youtube" (with the slash) or the URL form "set up hatbox - tryhatbox.com/youtube". Without the slash ("setup tryhatbox youtube") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:

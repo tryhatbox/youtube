@@ -10,6 +10,8 @@ Tell your AI agent (Claude Code, Codex, Cursor, OpenClaw):
 setup tryhatbox/youtube
 ```
 
+Type it with the slash: `setup tryhatbox youtube` (no slash) doesn't work. The web address works too:
+`set up hatbox - tryhatbox.com/youtube`.
 It asks for your email, connects YouTube Spy and tells you what to type first. You don't type any commands.
 Free to start: 100 credits, no card.
 
